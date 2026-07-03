@@ -1,0 +1,10 @@
+Project: AI Spam Email Classifier
+Skills: Python, Machine Learning, Naive Bayes
+Description: Built an AI model to classify spam emails.
+
+Project: Resume Analyzer
+Skills: Python, NLP
+Description: Extracted skills from resumes and matched them with jobs.
+
+Experience:
+AI Intern with hands-on machine learning projects.
